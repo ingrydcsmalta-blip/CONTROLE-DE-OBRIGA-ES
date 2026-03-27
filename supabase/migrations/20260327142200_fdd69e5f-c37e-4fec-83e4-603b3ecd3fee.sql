@@ -1,0 +1,1 @@
+ALTER TYPE public.atividade_economica ADD VALUE IF NOT EXISTS 'ambos';
